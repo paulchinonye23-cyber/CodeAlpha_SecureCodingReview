@@ -1,0 +1,1390 @@
+Run started:2026-12-27 22:54:26.083985+00:00
+
+Test results:
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'password123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/challenge/labs/bopla_lab/app.py:48:14
+47	users = {
+48	    "user1": {"password": "password123", "role": "developer"},
+49	    "user2": {"password": "pass456", "role": "manager"},
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'pass456'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/challenge/labs/bopla_lab/app.py:49:14
+48	    "user1": {"password": "password123", "role": "developer"},
+49	    "user2": {"password": "pass456", "role": "manager"},
+50	    "admin": {"password": "admin123", "role": "admin"},
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'admin123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/challenge/labs/bopla_lab/app.py:50:14
+49	    "user2": {"password": "pass456", "role": "manager"},
+50	    "admin": {"password": "admin123", "role": "admin"},
+51	}
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/challenge/labs/bopla_lab/app.py:152:4
+151	if __name__ == '__main__':
+152	    app.run(host='0.0.0.0', port=8080, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/challenge/labs/bopla_lab/app.py:152:17
+151	if __name__ == '__main__':
+152	    app.run(host='0.0.0.0', port=8080, debug=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'business_logic_secret_key_2024'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/challenge/labs/business_logic_lab/app.py:5:17
+4	app = Flask(__name__)
+5	app.secret_key = "business_logic_secret_key_2024"
+6	
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/challenge/labs/business_logic_lab/app.py:200:4
+199	if __name__ == '__main__':
+200	    app.run(host='0.0.0.0', port=5010, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/challenge/labs/business_logic_lab/app.py:200:17
+199	if __name__ == '__main__':
+200	    app.run(host='0.0.0.0', port=5010, debug=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'security_headers_secret_key_2024'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/challenge/labs/security_headers_lab/app.py:15:17
+14	app = Flask(__name__)
+15	app.secret_key = "security_headers_secret_key_2024"
+16	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'password123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/challenge/labs/security_headers_lab/app.py:20:8
+19	        "username": "john_doe",
+20	        "password": "password123",
+21	        "full_name": "John Doe",
+22	        "account_number": "****1234",
+23	        "balance": 25000.00,
+24	    },
+25	    "jane_smith": {
+26	        "username": "jane_smith",
+27	        "password": "securepass",
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'securepass'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/challenge/labs/security_headers_lab/app.py:27:8
+26	        "username": "jane_smith",
+27	        "password": "securepass",
+28	        "full_name": "Jane Smith",
+29	        "account_number": "****5678",
+30	        "balance": 15000.00,
+31	    },
+32	}
+33	TRANSACTIONS = []
+34	
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/challenge/labs/security_headers_lab/app.py:233:4
+232	if __name__ == '__main__':
+233	    app.run(host='0.0.0.0', port=5011, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/challenge/labs/security_headers_lab/app.py:233:17
+232	if __name__ == '__main__':
+233	    app.run(host='0.0.0.0', port=5011, debug=True)
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: 'pw'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: pygoat/challenge/tests.py:17:20
+16	    def setUp(self):
+17	        self.user = User.objects.create_user("alice", password="pw")
+18	        self.client.force_login(self.user)
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: 'pw'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: pygoat/challenge/tests.py:107:20
+106	    def setUp(self):
+107	        self.user = User.objects.create_user("bob", password="pw")
+108	        self.staff = User.objects.create_user("admin", password="pw", is_staff=True)
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: 'pw'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: pygoat/challenge/tests.py:108:21
+107	        self.user = User.objects.create_user("bob", password="pw")
+108	        self.staff = User.objects.create_user("admin", password="pw", is_staff=True)
+109	        self.lab = Lab.objects.create(name="mine", build_location="dockerized_labs/xss_lab", port=5006)
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: 'pw'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: pygoat/challenge/tests.py:207:20
+206	    def setUp(self):
+207	        self.user = User.objects.create_user("carol", password="pw")
+208	        self.client.force_login(self.user)
+
+--------------------------------------------------
+>> Issue: [B506:yaml_load] Use of unsafe yaml load. Allows instantiation of arbitrary objects. Consider yaml.safe_load().
+   Severity: Medium   Confidence: High
+   CWE: CWE-20 (https://cwe.mitre.org/data/definitions/20.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b506_yaml_load.html
+   Location: pygoat/dockerized_labs/a9_uckv_lab/app.py:62:19
+61	            # Intentionally vulnerable YAML loading
+62	            data = yaml.load(file.stream, Loader=yaml.Loader)
+63	            return render_template("result.html", content=data, filename=file.filename)
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/a9_uckv_lab/app.py:124:4
+123	    # Ensure we're binding to all interfaces
+124	    app.run(host="0.0.0.0", port=9000, debug=True, use_reloader=True, threaded=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/a9_uckv_lab/app.py:124:17
+123	    # Ensure we're binding to all interfaces
+124	    app.run(host="0.0.0.0", port=9000, debug=True, use_reloader=True, threaded=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'insecure-secret-key'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:12:11
+11	app = Flask("app")
+12	app.config["SECRET_KEY"] = "insecure-secret-key"  # Intentionally weak secret key
+13	app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///auth.db"
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: '2022_in_pygoat@pygoat.com'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:44:17
+43	ADMIN_USERNAME = "admin_pygoat@pygoat.com"
+44	ADMIN_PASSWORD = "2022_in_pygoat@pygoat.com"  # This will be hashed with Argon2
+45	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: '0b14d501a594442a01c6859541bcb3e8164d183d32937b851835442f69d5c94e'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:53:8
+52	        "role": "user",
+53	        "password": "0b14d501a594442a01c6859541bcb3e8164d183d32937b851835442f69d5c94e",
+54	    },
+55	    "User2": {
+56	        "userid": "2",
+57	        "username": "User2",
+58	        "role": "user",
+59	        "password": "6cf615d5bcaac778352a8f1f3360d23f02f34ec182e259897fd6ce485d7870d4",
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: '6cf615d5bcaac778352a8f1f3360d23f02f34ec182e259897fd6ce485d7870d4'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:59:8
+58	        "role": "user",
+59	        "password": "6cf615d5bcaac778352a8f1f3360d23f02f34ec182e259897fd6ce485d7870d4",
+60	    },
+61	    "User3": {
+62	        "userid": "3",
+63	        "username": "User3",
+64	        "role": "user",
+65	        "password": "5906ac361a137e2d286465cd6588ebb5ac3f5ae955001100bc41577c3d751764",
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: '5906ac361a137e2d286465cd6588ebb5ac3f5ae955001100bc41577c3d751764'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:65:8
+64	        "role": "user",
+65	        "password": "5906ac361a137e2d286465cd6588ebb5ac3f5ae955001100bc41577c3d751764",
+66	    },
+67	    "Admin": {
+68	        "userid": "0",
+69	        "username": "Admin",
+70	        "role": "admin",
+71	        "password": "b60d121b438a380c343d5ec3c2037564b82ffef3819eb9434d832d36dc948054",
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'b60d121b438a380c343d5ec3c2037564b82ffef3819eb9434d832d36dc948054'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:71:8
+70	        "role": "admin",
+71	        "password": "b60d121b438a380c343d5ec3c2037564b82ffef3819eb9434d832d36dc948054",
+72	    },
+73	}
+74	
+75	
+76	def init_db():
+77	    with app.app_context():
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:99:22
+98	            # Vulnerable: Short OTP, no rate limiting
+99	            otp = str(random.randint(100, 999))
+100	            if email == "admin@pygoat.com":
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:198:16
+197	                        )
+198	                except:
+199	                    pass
+200	            return render_template("lab3.html")
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:201:8
+200	            return render_template("lab3.html")
+201	        except:
+202	            pass
+203	        return render_template("lab3.html")
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:238:4
+237	    init_db()
+238	    app.run(host="0.0.0.0", port=5007, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/auth_failure_lab/app.py:238:17
+237	    init_db()
+238	    app.run(host="0.0.0.0", port=5007, debug=True)
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/broken_access_lab/main.py:70:4
+69	if __name__ == '__main__':
+70	    app.run(host='0.0.0.0', port=8080, debug=True) 
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/broken_access_lab/main.py:70:17
+69	if __name__ == '__main__':
+70	    app.run(host='0.0.0.0', port=8080, debug=True) 
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/broken_auth_lab/app.py:16:17
+15	app = Flask(__name__)
+16	app.secret_key = "your-secret-key-here"  # Vulnerable: Hardcoded secret key
+17	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'admin123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/broken_auth_lab/app.py:21:8
+20	    "admin": {
+21	        "password": "admin123",  # Vulnerable: Weak password
+22	        "email": "admin@example.com",
+23	        "role": "admin",
+24	    },
+25	    "user": {
+26	        "password": "password123",  # Vulnerable: Weak password
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'password123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/broken_auth_lab/app.py:26:8
+25	    "user": {
+26	        "password": "password123",  # Vulnerable: Weak password
+27	        "email": "user@example.com",
+28	        "role": "user",
+29	    },
+30	}
+31	
+
+--------------------------------------------------
+>> Issue: [B324:hashlib] Use of weak MD5 hash for security. Consider usedforsecurity=False
+   Severity: High   Confidence: High
+   CWE: CWE-327 (https://cwe.mitre.org/data/definitions/327.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html
+   Location: pygoat/dockerized_labs/broken_auth_lab/app.py:103:20
+102	            # Vulnerable: Predictable token generation
+103	            token = hashlib.md5(f"{email}:{datetime.now()}".encode()).hexdigest()
+104	            password_reset_tokens[token] = username
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: pygoat/dockerized_labs/broken_auth_lab/app.py:138:4
+137	            )
+138	    except:
+139	        pass
+140	    return redirect(url_for("lab"))
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/broken_auth_lab/app.py:147:4
+146	if __name__ == '__main__':
+147	    app.run(host='0.0.0.0', port=5000, debug=True)  # Vulnerable: Debug mode enabled in production 
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/broken_auth_lab/app.py:147:17
+146	if __name__ == '__main__':
+147	    app.run(host='0.0.0.0', port=5000, debug=True)  # Vulnerable: Debug mode enabled in production 
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: pygoat/dockerized_labs/command_injection_lab/app.py:2:0
+1	from flask import Flask, render_template, request
+2	import subprocess
+3	import os
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/command_injection_lab/app.py:6:11
+5	app = Flask(__name__)
+6	app.config["SECRET_KEY"] = "your-secret-key-here"
+7	
+
+--------------------------------------------------
+>> Issue: [B602:subprocess_popen_with_shell_equals_true] subprocess call with shell=True identified, security issue.
+   Severity: High   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b602_subprocess_popen_with_shell_equals_true.html
+   Location: pygoat/dockerized_labs/command_injection_lab/app.py:30:22
+29	            process = subprocess.Popen(
+30	                command, shell=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE
+31	            )
+32	            stdout, stderr = process.communicate()
+33	            output = stdout.decode("utf-8") + stderr.decode("utf-8")
+
+--------------------------------------------------
+>> Issue: [B307:blacklist] Use of possibly insecure function - consider using safer ast.literal_eval.
+   Severity: Medium   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b307-eval
+   Location: pygoat/dockerized_labs/command_injection_lab/app.py:49:21
+48	            expression = request.form.get("val", "")
+49	            output = eval(expression)
+50	            return render_template("lab2.html", output=str(output))
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/command_injection_lab/app.py:60:4
+59	if __name__ == '__main__':
+60	    app.run(host='0.0.0.0', port=5013, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/command_injection_lab/app.py:60:17
+59	if __name__ == '__main__':
+60	    app.run(host='0.0.0.0', port=5013, debug=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'crypto_failure_lab_secret_key'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/crypto_failure_lab/app.py:7:17
+6	app = Flask(__name__)
+7	app.secret_key = "crypto_failure_lab_secret_key"
+8	
+
+--------------------------------------------------
+>> Issue: [B324:hashlib] Use of weak SHA1 hash for security. Consider usedforsecurity=False
+   Severity: High   Confidence: High
+   CWE: CWE-327 (https://cwe.mitre.org/data/definitions/327.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html
+   Location: pygoat/dockerized_labs/crypto_failure_lab/app.py:25:11
+24	def custom_hash(password):
+25	    return hashlib.sha1(password.encode()).hexdigest()
+26	
+
+--------------------------------------------------
+>> Issue: [B324:hashlib] Use of weak MD5 hash for security. Consider usedforsecurity=False
+   Severity: High   Confidence: High
+   CWE: CWE-327 (https://cwe.mitre.org/data/definitions/327.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html
+   Location: pygoat/dockerized_labs/crypto_failure_lab/app.py:38:24
+37	        password = request.form.get("password")
+38	        password_hash = hashlib.md5(password.encode()).hexdigest()
+39	        if username in LAB1_USERS and LAB1_USERS[username] == password_hash:
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'P@$$w0rd'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/crypto_failure_lab/app.py:88:46
+87	        # In a real app, you'd validate credentials here
+88	        if username == "User" and password == "P@$$w0rd":
+89	            expire = datetime.datetime.now() + datetime.timedelta(minutes=60)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/crypto_failure_lab/app.py:115:17
+114	if __name__ == '__main__':
+115	    app.run(host='0.0.0.0', port=5000)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/dependency_attack_lab/app.py:7:11
+6	app = Flask(__name__)
+7	app.config["SECRET_KEY"] = "your-secret-key-here"
+8	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'SuperSecret123!'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/dependency_attack_lab/app.py:12:4
+11	    "api_key": "[REDACTED_API_KEY]",
+12	    "db_password": "SuperSecret123!",
+13	    "user_token": "token_abc123",
+14	}
+15	
+16	
+17	class MaliciousDependency:
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'token_abc123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/dependency_attack_lab/app.py:13:4
+12	    "db_password": "SuperSecret123!",
+13	    "user_token": "token_abc123",
+14	}
+15	
+16	
+17	class MaliciousDependency:
+18	    """Simulated malicious dependency that steals data"""
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/dependency_attack_lab/app.py:198:4
+197	if __name__ == "__main__":
+198	    app.run(host="0.0.0.0", port=5020, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/dependency_attack_lab/app.py:198:17
+197	if __name__ == "__main__":
+198	    app.run(host="0.0.0.0", port=5020, debug=True)
+
+--------------------------------------------------
+>> Issue: [B403:blacklist] Consider possible security implications associated with pickle module.
+   Severity: Low   Confidence: High
+   CWE: CWE-502 (https://cwe.mitre.org/data/definitions/502.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b403-import-pickle
+   Location: pygoat/dockerized_labs/insec_des_lab/main.py:2:0
+1	from flask import Flask, render_template, request, make_response
+2	import pickle
+3	import base64
+
+--------------------------------------------------
+>> Issue: [B301:blacklist] Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.
+   Severity: Medium   Confidence: High
+   CWE: CWE-502 (https://cwe.mitre.org/data/definitions/502.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b301-pickle
+   Location: pygoat/dockerized_labs/insec_des_lab/main.py:40:15
+39	        # Intentionally vulnerable deserialization, matching PyGoat
+40	        user = pickle.loads(decoded_data)
+41	
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/insec_des_lab/main.py:61:17
+60	if __name__ == '__main__':
+61	    app.run(host='0.0.0.0', port=8080)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/insecure_design_lab/app.py:8:17
+7	app = Flask(__name__)
+8	app.secret_key = "your-secret-key-here"  # Change in production
+9	
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: pygoat/dockerized_labs/insecure_design_lab/app.py:34:8
+33	    return "".join(
+34	        random.choices(string.ascii_uppercase + string.ascii_lowercase, k=10)
+35	    )
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/insecure_design_lab/app.py:153:4
+152	if __name__ == '__main__':
+153	    app.run(host='0.0.0.0', port=5008, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/insecure_design_lab/app.py:153:17
+152	if __name__ == '__main__':
+153	    app.run(host='0.0.0.0', port=5008, debug=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/insufficient_logging_lab/app.py:7:17
+6	app = Flask(__name__)
+7	app.secret_key = "your-secret-key-here"  # For flash messages
+8	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'secretpass123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/insufficient_logging_lab/app.py:15:19
+14	# User database (in memory for demonstration)
+15	users = {"admin": {"password": "secretpass123", "role": "admin", "failed_attempts": 0}}
+16	
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/insufficient_logging_lab/app.py:96:4
+95	
+96	    app.run(host="0.0.0.0", port=5014, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/insufficient_logging_lab/app.py:96:17
+95	
+96	    app.run(host="0.0.0.0", port=5014, debug=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/open_source_library_attack_lab/app.py:5:11
+4	app = Flask(__name__)
+5	app.config["SECRET_KEY"] = "your-secret-key-here"
+6	
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/open_source_library_attack_lab/app.py:259:4
+258	if __name__ == "__main__":
+259	    app.run(host="0.0.0.0", port=5022, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/open_source_library_attack_lab/app.py:259:17
+258	if __name__ == "__main__":
+259	    app.run(host="0.0.0.0", port=5022, debug=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/package_injection_lab/app.py:7:11
+6	app = Flask(__name__)
+7	app.config["SECRET_KEY"] = "your-secret-key-here"
+8	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'SuperSecretPassword123!'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/package_injection_lab/app.py:12:4
+11	    "api_key": "[REDACTED_API_KEY]",
+12	    "db_password": "SuperSecretPassword123!",
+13	    "user_token": "token_xyz789",
+14	    "encryption_key": "enc_key_abc123def456",
+15	}
+16	
+17	
+18	class TyposquattingPackage:
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'token_xyz789'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/package_injection_lab/app.py:13:4
+12	    "db_password": "SuperSecretPassword123!",
+13	    "user_token": "token_xyz789",
+14	    "encryption_key": "enc_key_abc123def456",
+15	}
+16	
+17	
+18	class TyposquattingPackage:
+19	    """Simulated typosquatting package that mimics a popular library"""
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/package_injection_lab/app.py:260:4
+259	if __name__ == "__main__":
+260	    app.run(host="0.0.0.0", port=5021, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/package_injection_lab/app.py:260:17
+259	if __name__ == "__main__":
+260	    app.run(host="0.0.0.0", port=5021, debug=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here-not-very-secure'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sde/app.py:6:11
+5	# Sensitive config data
+6	app.config["SECRET_KEY"] = "your-secret-key-here-not-very-secure"
+7	app.config["DEBUG"] = True
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'access-token-xyz789'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sde/app.py:13:11
+12	app.config["PRIVATE_KEY"] = "private-key-content-here"
+13	app.config["TOKEN"] = "access-token-xyz789"
+14	app.config["SIGNATURE"] = "signature-secret-key"
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'admin-password-123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sde/app.py:15:11
+14	app.config["SIGNATURE"] = "signature-secret-key"
+15	app.config["PASS"] = "admin-password-123"
+16	
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/sde/app.py:49:4
+48	if __name__ == "__main__":
+49	    app.run(host="0.0.0.0", port=5100, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/sde/app.py:49:17
+48	if __name__ == "__main__":
+49	    app.run(host="0.0.0.0", port=5100, debug=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'secret356!werndt9038'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:14:4
+13	    "api_key": "[REDACTED_API_KEY]",
+14	    "secret_key": "secret356!werndt9038",
+15	}
+16	
+17	
+18	@app.route("/")
+19	def index():
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'None'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:34:24
+33	    else:
+34	        return jsonify({"secret": None})
+35	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'super_secret_production_key_123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:55:8
+54	    app_config = {
+55	        "SECRET_KEY": "super_secret_production_key_123",
+56	        "DATABASE_URI": "postgresql://admin:secretpassword@production-db.internal:5432/users",
+57	        "REDIS_PASSWORD": "redis_prod_password_456",
+58	        "AWS_ACCESS_KEY": "AKIA1234567890ABCDEF",
+59	        "AWS_SECRET_KEY": "aws_secret_key_very_sensitive_789",
+60	        "STRIPE_API_KEY": "[REDACTED_API_KEY]",
+61	        "ADMIN_CREDENTIALS": {
+62	            "username": "admin",
+63	            "password": "admin_secure_password_999",
+64	        },
+65	    }
+66	
+67	    # Production API endpoints that shouldn't be exposed
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'redis_prod_password_456'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:57:8
+56	        "DATABASE_URI": "postgresql://admin:secretpassword@production-db.internal:5432/users",
+57	        "REDIS_PASSWORD": "redis_prod_password_456",
+58	        "AWS_ACCESS_KEY": "AKIA1234567890ABCDEF",
+59	        "AWS_SECRET_KEY": "aws_secret_key_very_sensitive_789",
+60	        "STRIPE_API_KEY": "[REDACTED_API_KEY]",
+61	        "ADMIN_CREDENTIALS": {
+62	            "username": "admin",
+63	            "password": "admin_secure_password_999",
+64	        },
+65	    }
+66	
+67	    # Production API endpoints that shouldn't be exposed
+68	    internal_apis = {
+69	        "auth_service": "http://internal-auth.prod:8080",
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'aws_secret_key_very_sensitive_789'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:59:8
+58	        "AWS_ACCESS_KEY": "AKIA1234567890ABCDEF",
+59	        "AWS_SECRET_KEY": "aws_secret_key_very_sensitive_789",
+60	        "STRIPE_API_KEY": "[REDACTED_API_KEY]",
+61	        "ADMIN_CREDENTIALS": {
+62	            "username": "admin",
+63	            "password": "admin_secure_password_999",
+64	        },
+65	    }
+66	
+67	    # Production API endpoints that shouldn't be exposed
+68	    internal_apis = {
+69	        "auth_service": "http://internal-auth.prod:8080",
+70	        "payment_service": "http://internal-payments.prod:9000",
+71	        "admin_panel": "http://internal-admin.prod:8888",
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'admin_secure_password_999'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:63:12
+62	            "username": "admin",
+63	            "password": "admin_secure_password_999",
+64	        },
+65	    }
+66	
+67	    # Production API endpoints that shouldn't be exposed
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'jwt_signing_key_very_secret'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:76:15
+75	    os.environ["ENCRYPTION_KEY"] = "encryption_key_should_not_be_exposed"
+76	    os.environ["JWT_SECRET"] = "jwt_signing_key_very_secret"
+77	    os.environ["ADMIN_TOKEN"] = "admin_access_token_highly_sensitive"
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'admin_access_token_highly_sensitive'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:77:15
+76	    os.environ["JWT_SECRET"] = "jwt_signing_key_very_secret"
+77	    os.environ["ADMIN_TOKEN"] = "admin_access_token_highly_sensitive"
+78	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'secret123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:98:13
+97	    # Using a weak secret key (misconfiguration)
+98	    secret = "secret123"
+99	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'secret123'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:115:13
+114	    token = request.get_json().get("token", "")
+115	    secret = "secret123"
+116	    try:
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:135:4
+134	if __name__ == '__main__':
+135	    app.run(debug=True, host='0.0.0.0', port=5009)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/sec_misconfig/app.py:135:29
+134	if __name__ == '__main__':
+135	    app.run(debug=True, host='0.0.0.0', port=5009)
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: pygoat/dockerized_labs/sensitive_data_exposure/dataexposure/views.py:50:19
+49	    chars = string.ascii_lowercase + string.digits
+50	    return "".join(random.choices(chars, k=16))  # 16 chars should be enough right?
+51	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'django-insecure-key-for-demonstration-only'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sensitive_data_exposure/sensitive_data_lab/settings.py:8:13
+7	# SECURITY WARNING: keep the secret key used in production secret!
+8	SECRET_KEY = "django-insecure-key-for-demonstration-only"
+9	
+
+--------------------------------------------------
+>> Issue: [B403:blacklist] Consider possible security implications associated with pickle module.
+   Severity: Low   Confidence: High
+   CWE: CWE-502 (https://cwe.mitre.org/data/definitions/502.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b403-import-pickle
+   Location: pygoat/dockerized_labs/software_integrity_lab/app.py:3:0
+2	import base64
+3	import pickle
+4	import os
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/software_integrity_lab/app.py:9:11
+8	app = Flask(__name__)
+9	app.config["SECRET_KEY"] = "your-secret-key-here"
+10	
+
+--------------------------------------------------
+>> Issue: [B301:blacklist] Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.
+   Severity: Medium   Confidence: High
+   CWE: CWE-502 (https://cwe.mitre.org/data/definitions/502.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b301-pickle
+   Location: pygoat/dockerized_labs/software_integrity_lab/app.py:44:20
+43	            token = base64.b64decode(token)
+44	            admin = pickle.loads(
+45	                token
+46	            )  # Intentionally vulnerable to pickle deserialization
+47	            if admin.admin == 1:
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/software_integrity_lab/app.py:90:4
+89	
+90	    app.run(host="0.0.0.0", port=5011, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/software_integrity_lab/app.py:90:17
+89	
+90	    app.run(host="0.0.0.0", port=5011, debug=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/sql_injection_lab/app.py:7:11
+6	app = Flask(__name__)
+7	app.config["SECRET_KEY"] = "your-secret-key-here"
+8	
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: pygoat/dockerized_labs/sql_injection_lab/app.py:51:14
+50	        sql_query = (
+51	            f"SELECT * FROM users WHERE username='{username}' AND password='{password}'"
+52	        )
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/sql_injection_lab/app.py:78:4
+77	
+78	    app.run(host="0.0.0.0", port=5012, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/sql_injection_lab/app.py:78:17
+77	
+78	    app.run(host="0.0.0.0", port=5012, debug=True)
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your_secret_key_here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/ssrf_lab/app.py:6:17
+5	app = Flask(__name__)
+6	app.secret_key = "your_secret_key_here"  # Required for flash messages
+7	
+
+--------------------------------------------------
+>> Issue: [B113:request_without_timeout] Call to requests without timeout
+   Severity: Medium   Confidence: Low
+   CWE: CWE-400 (https://cwe.mitre.org/data/definitions/400.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b113_request_without_timeout.html
+   Location: pygoat/dockerized_labs/ssrf_lab/app.py:37:23
+36	        try:
+37	            response = requests.get(url)
+38	            flash("Successfully fetched URL!", "success")
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/ssrf_lab/app.py:65:17
+64	if __name__ == '__main__':
+65	    app.run(host='0.0.0.0', port=5000)
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/template_injection_lab/app.py:123:4
+122	if __name__ == '__main__':
+123	    app.run(host='0.0.0.0', port=5015, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/template_injection_lab/app.py:123:17
+122	if __name__ == '__main__':
+123	    app.run(host='0.0.0.0', port=5015, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/xss_lab/app.py:94:17
+93	if __name__ == '__main__':
+94	    app.run(host='0.0.0.0', port=5006)
+
+--------------------------------------------------
+>> Issue: [B409:blacklist] Using START_ELEMENT to parse untrusted XML data is known to be vulnerable to XML attacks. Replace START_ELEMENT with the equivalent defusedxml package, or make sure defusedxml.defuse_stdlib() is called.
+   Severity: Low   Confidence: High
+   CWE: CWE-20 (https://cwe.mitre.org/data/definitions/20.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b409-import-xml-pulldom
+   Location: pygoat/dockerized_labs/xxe_lab/app.py:3:0
+2	from flask_sqlalchemy import SQLAlchemy
+3	from xml.dom.pulldom import START_ELEMENT, parseString
+4	from xml.sax import make_parser
+
+--------------------------------------------------
+>> Issue: [B406:blacklist] Using make_parser to parse untrusted XML data is known to be vulnerable to XML attacks. Replace make_parser with the equivalent defusedxml package, or make sure defusedxml.defuse_stdlib() is called.
+   Severity: Low   Confidence: High
+   CWE: CWE-20 (https://cwe.mitre.org/data/definitions/20.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b406-import-xml-sax
+   Location: pygoat/dockerized_labs/xxe_lab/app.py:4:0
+3	from xml.dom.pulldom import START_ELEMENT, parseString
+4	from xml.sax import make_parser
+5	from xml.sax.handler import feature_external_ges
+
+--------------------------------------------------
+>> Issue: [B406:blacklist] Using feature_external_ges to parse untrusted XML data is known to be vulnerable to XML attacks. Replace feature_external_ges with the equivalent defusedxml package, or make sure defusedxml.defuse_stdlib() is called.
+   Severity: Low   Confidence: High
+   CWE: CWE-20 (https://cwe.mitre.org/data/definitions/20.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b406-import-xml-sax
+   Location: pygoat/dockerized_labs/xxe_lab/app.py:5:0
+4	from xml.sax import make_parser
+5	from xml.sax.handler import feature_external_ges
+6	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'your-secret-key-here'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/dockerized_labs/xxe_lab/app.py:8:11
+7	app = Flask(__name__)
+8	app.config["SECRET_KEY"] = "your-secret-key-here"
+9	app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///comments.db"
+
+--------------------------------------------------
+>> Issue: [B317:blacklist] Using xml.sax.make_parser to parse untrusted XML data is known to be vulnerable to XML attacks. Replace xml.sax.make_parser with its defusedxml equivalent function or make sure defusedxml.defuse_stdlib() is called
+   Severity: Medium   Confidence: High
+   CWE: CWE-20 (https://cwe.mitre.org/data/definitions/20.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b313-b320-xml-bad-sax
+   Location: pygoat/dockerized_labs/xxe_lab/app.py:57:21
+56	            # Create a vulnerable XML parser that allows external entities
+57	            parser = make_parser()
+58	            parser.setFeature(feature_external_ges, True)
+
+--------------------------------------------------
+>> Issue: [B319:blacklist] Using xml.dom.pulldom.parseString to parse untrusted XML data is known to be vulnerable to XML attacks. Replace xml.dom.pulldom.parseString with its defusedxml equivalent function or make sure defusedxml.defuse_stdlib() is called
+   Severity: Medium   Confidence: High
+   CWE: CWE-20 (https://cwe.mitre.org/data/definitions/20.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b313-b320-xml-bad-pulldom
+   Location: pygoat/dockerized_labs/xxe_lab/app.py:61:18
+60	            # Parse the XML data
+61	            doc = parseString(request.data.decode("utf-8"), parser=parser)
+62	
+
+--------------------------------------------------
+>> Issue: [B201:flask_debug_true] A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+   Severity: High   Confidence: Medium
+   CWE: CWE-94 (https://cwe.mitre.org/data/definitions/94.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b201_flask_debug_true.html
+   Location: pygoat/dockerized_labs/xxe_lab/app.py:95:4
+94	if __name__ == '__main__':
+95	    app.run(host='0.0.0.0', port=5010, debug=True)
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/dockerized_labs/xxe_lab/app.py:95:17
+94	if __name__ == '__main__':
+95	    app.run(host='0.0.0.0', port=5010, debug=True)
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: 'pw'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: pygoat/introduction/tests.py:15:21
+14	        Lab.objects.create(name="sql_injection_lab", build_location="x", port=5001, is_custom=False)
+15	        self.alice = User.objects.create_user("alice", password="pw")
+16	        self.alice_bob = User.objects.create_user("alice-bob", password="pw")
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: 'pw'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: pygoat/introduction/tests.py:16:25
+15	        self.alice = User.objects.create_user("alice", password="pw")
+16	        self.alice_bob = User.objects.create_user("alice-bob", password="pw")
+17	
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: 'pw'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: pygoat/introduction/tests.py:74:32
+73	    def test_robots_served_to_logged_in_user(self):
+74	        self.client.force_login(User.objects.create_user("u", password="pw"))
+75	        resp = self.client.get("/robots.txt")
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: pygoat/introduction/views.py:241:8
+240	    return "".join(
+241	        random.choices(string.ascii_uppercase + string.ascii_lowercase, k=10)
+242	    )
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'lr66%-a!$km5ed@n5ug!tya5bv!0(yqwa1tn!q%0%3m2nh%oml'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/pygoat/settings.py:23:13
+22	# SECURITY WARNING: keep the secret key used in production secret!
+23	SECRET_KEY = "lr66%-a!$km5ed@n5ug!tya5bv!0(yqwa1tn!q%0%3m2nh%oml"
+24	
+
+--------------------------------------------------
+>> Issue: [B104:hardcoded_bind_all_interfaces] Possible binding to all interfaces.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-605 (https://cwe.mitre.org/data/definitions/605.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b104_hardcoded_bind_all_interfaces.html
+   Location: pygoat/pygoat/settings.py:30:41
+29	
+30	ALLOWED_HOSTS = ["pygoat.herokuapp.com", "0.0.0.0", "127.0.0.1", "localhost", "lvh.me", ".lvh.me", "web"]
+31	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'PYGOAT'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: pygoat/pygoat/settings.py:179:20
+178	
+179	SECRET_COOKIE_KEY = "PYGOAT"
+180	CSRF_TRUSTED_ORIGINS = [
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: 'pw'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: pygoat/scoring/tests.py:77:20
+76	        call_command("seed_scoring", stdout=StringIO())
+77	        self.user = User.objects.create_user("alice", password="pw")
+78	        self.hard = DifficultyLevel.objects.get(name="Hard")
+
+--------------------------------------------------
+>> Issue: [B106:hardcoded_password_funcarg] Possible hardcoded password: 'pw'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b106_hardcoded_password_funcarg.html
+   Location: pygoat/scoring/tests.py:160:15
+159	    def test_complete_without_start_gets_no_time_bonus_and_is_idempotent(self):
+160	        user = User.objects.create_user("bob", password="pw")
+161	        completion, first = complete_tracking(user, "lab", 1, content_name="x")
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: pygoat/uninstaller.py:5:0
+4	import platform
+5	import subprocess
+6	import sys
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: pygoat/uninstaller.py:46:12
+45	            pip_v = "pip3" if (which("pip3") is not None) else "pip"
+46	            subprocess.run(
+47	                [pip_v, "install", "--upgrade", "pip"],
+48	                stdout=subprocess.DEVNULL,
+49	                stderr=subprocess.DEVNULL,
+50	            )
+51	        subprocess.check_call(
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: pygoat/uninstaller.py:51:8
+50	            )
+51	        subprocess.check_call(
+52	            [sys.executable, "-m", "pip", "uninstall", "-yr", "requirements.txt"]
+53	        )
+54	    except subprocess.CalledProcessError:
+
+--------------------------------------------------
+>> Issue: [B603:subprocess_without_shell_equals_true] subprocess call - check for execution of untrusted input.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html
+   Location: pygoat/uninstaller.py:73:8
+72	    try:
+73	        subprocess.check_call([sys.executable, "-m", "pip", "uninstall", "-y", "pip"])
+74	    except subprocess.CalledProcessError:
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 6329
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 75
+		Medium: 32
+		High: 23
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 2
+		Medium: 101
+		High: 27
+Files skipped (0):
